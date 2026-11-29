@@ -92,3 +92,10 @@ Watching anime and Investing.
 * **Fun / Interesting Fact:** Can doom scroll for 12 hrs a day
 * **Hobbies & Interests:** Dancing , watching movies and web series, listening to music and playing basketball
 * **Author:** Shubra
+
+### Shubra
+
+* **Roll Number:** MM24B015
+* **Fun / Interesting Fact:** She is an ambivert who enjoys spending time with people but also values having her own space.
+* **Hobbies & Interests:**sketching, listening to music
+* **Author:** Jetha Harshini
