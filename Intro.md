@@ -86,6 +86,16 @@ awake for 45 hours and then sleep for 24 hrs continuously.
 Watching anime and Investing.
 * **Author:** Pavuluri Navadeep
 
+---
+
+### Ishan
+
+* **Roll Number:** EE25B057
+* **Fun / Interesting Fact:** Can identify constellations in a clear sky.
+* **Hobbies & Interests:** Swimming and Astronomy.
+* **Author:** Ananya
+
+---
 ### Tanvi
 
 * **Roll Number:** ME25B132
@@ -103,6 +113,11 @@ Watching anime and Investing.
 * **Author:** Jeet
 
 ---
+### Jetha Harshini
+* **Roll Number:** EE24B124
+* **Fun / Interesting Fact:** Introvert on the outside, extrovert on the inside.
+* **Hobbies & Interests:**  Photography, Drawing, and creative stuff and I'm pretty much excited to improve my coding skills.
+* **Author:** Kartheek
 ### Shubra
 
 * **Roll Number:** MM24B015
