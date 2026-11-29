@@ -16,17 +16,19 @@ Welcome to our open-source practice repo! Instead of writing your own bio, pair 
 ---
 ### Shaik Shafiya Tabassum
 
-### SriVijay
-* **Roll Number:** EE24B146
-* **Fun / Interesting Fact:** Has a thing for bitter stuff.
-* **Hobbies & Interests:** Playing Chess
-* **Author:** Prathiv
 * **Roll Number:** EE24B144
 * **Fun / Interesting Fact:** Her name has two pronounciations "Sha-fi-ya" and  "Shaa-fi-ya" and she responds to both.
 * **Hobbies & Interests:** Badminton and Travelling with family
 * **Author:** Gagan Sai
 ---
 
+### SriVijay
+
+* **Roll Number:** EE24B146
+* **Fun / Interesting Fact:** Has a thing for bitter stuff.
+* **Hobbies & Interests:** Playing Chess
+* **Author:** Prathiv
+---
 ### Tausif
 
 * **Roll Number:** CH24B069
@@ -83,3 +85,10 @@ awake for 45 hours and then sleep for 24 hrs continuously.
 * **Hobbies & Interests:** Playing Volleyball,
 Watching anime and Investing.
 * **Author:** Pavuluri Navadeep
+
+### Tanvi
+
+* **Roll Number:** ME25B132
+* **Fun / Interesting Fact:** Can doom scroll for 12 hrs a day
+* **Hobbies & Interests:** Dancing , watching movies and web series, listening to music and playing basketball
+* **Author:** Shubra
