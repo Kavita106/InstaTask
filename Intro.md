@@ -21,6 +21,7 @@ Welcome to our open-source practice repo! Instead of writing your own bio, pair 
 * **Hobbies & Interests:** Badminton and Travelling with family
 * **Author:** Gagan Sai
 ---
+
 ### SriVijay
 
 * **Roll Number:** EE24B146
@@ -44,6 +45,16 @@ Welcome to our open-source practice repo! Instead of writing your own bio, pair 
 * **Author:** Tausif
 
 ---
+
+### Kavita
+
+* **Roll Number:** CE24B106
+* **Fun / Interesting Fact:** Likes watching movies and series
+* **Hobbies & Interests:** Listening to music, singing
+* **Author:** Srivijay
+
+---
+
 ### Prathiv
 
 * **Roll Number:** CH24B085
