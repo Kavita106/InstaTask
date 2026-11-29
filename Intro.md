@@ -92,3 +92,14 @@ Watching anime and Investing.
 * **Fun / Interesting Fact:** Can doom scroll for 12 hrs a day
 * **Hobbies & Interests:** Dancing , watching movies and web series, listening to music and playing basketball
 * **Author:** Shubra
+
+---
+
+### Abinav
+
+* **Roll Number:** ME25B006
+* **Fun / Interesting Fact:** Can sleep at any time and anywhere
+* **Hobbies & Interests:** Watching anime, going to gym and sleeping
+* **Author:** Jeet
+
+---
