@@ -97,5 +97,5 @@ Watching anime and Investing.
 
 * **Roll Number:** MM24B015
 * **Fun / Interesting Fact:** She is an ambivert who enjoys spending time with people but also values having her own space.
-* **Hobbies & Interests:**sketching, listening to music
+*  **Hobbies & Interests:** sketching, listening to music
 * **Author:** Jetha Harshini
