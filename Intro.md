@@ -92,3 +92,10 @@ Watching anime and Investing.
 * **Fun / Interesting Fact:** Can doom scroll for 12 hrs a day
 * **Hobbies & Interests:** Dancing , watching movies and web series, listening to music and playing basketball
 * **Author:** Shubra
+
+---
+### Jetha Harshini
+* **Roll Number:** EE24B124
+* **Fun / Interesting Fact:** Introvert on the outside, extrovert on the inside.
+* **Hobbies & Interests:**  Photography, Drawing, and creative stuff and I'm pretty much excited to improve my coding skills.
+* **Author:** Kartheek
