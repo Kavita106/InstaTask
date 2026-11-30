@@ -131,3 +131,13 @@ Watching anime and Investing.
 * **Fun / Interesting Fact:** loves coffee so much that he can't function well without having it in the morning.
 *  **Hobbies & Interests:** he likes reading novels and watching anime
 * **Author:** abinav
+
+---
+### Nisha
+
+* **Roll Number:** EP25B022
+* **Fun / Interesting Fact:** Likes blue
+* **Hobbies & Interests:** listening to music
+* **Author:** Bhuvana Keerthi K
+
+---
