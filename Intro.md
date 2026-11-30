@@ -148,3 +148,10 @@ Watching anime and Investing.
 * **Author:** Bhuvana Keerthi K
 
 ---
+
+### Pavyaa
+
+* **Roll Number:** CS24B039
+* **Fun / Interesting Fact:** Enjoys creating things through paper art and craftwork
+* **Hobbies & Interests:** Running,cycling,fitness,dancing
+* **Author:** Nisha 
