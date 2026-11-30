@@ -115,3 +115,10 @@ Watching anime and Investing.
 * **Fun / Interesting Fact:** She is an ambivert who enjoys spending time with people but also values having her own space.
 *  **Hobbies & Interests:** sketching, listening to music
 * **Author:** Jetha Harshini
+
+### JEET INDER
+
+* **Roll Number:** ME24B026
+* **Fun / Interesting Fact:** loves coffee so much that he can't function well without having it in the morning.
+*  **Hobbies & Interests:** he likes reading novels and watching anime
+* **Author:** abinav
