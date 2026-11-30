@@ -104,6 +104,15 @@ Watching anime and Investing.
 * **Author:** Shubra
 
 ---
+
+### Abinav
+
+* **Roll Number:** ME25B006
+* **Fun / Interesting Fact:** Can sleep at any time and anywhere
+* **Hobbies & Interests:** Watching anime, going to gym and sleeping
+* **Author:** Jeet
+
+---
 ### Jetha Harshini
 * **Roll Number:** EE24B124
 * **Fun / Interesting Fact:** Introvert on the outside, extrovert on the inside.
