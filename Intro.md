@@ -102,6 +102,13 @@ Watching anime and Investing.
 * **Fun / Interesting Fact:** Can doom scroll for 12 hrs a day
 * **Hobbies & Interests:** Dancing , watching movies and web series, listening to music and playing basketball
 * **Author:** Shubra
+  
+### Bhuvana
+
+* **Roll Number:** DA26B018
+* **Fun / Interesting Fact:**  Knew about Claude very few days back, and say different hobbies everytime someone asks
+* **Hobbies & Interests:** Reading stories, doing art and crafts, etc have many hobbies
+* **Author:** Sanjay
 
 ---
 
@@ -132,9 +139,21 @@ Watching anime and Investing.
 *  **Hobbies & Interests:** he likes reading novels and watching anime
 * **Author:** abinav
 
+
 ### Harshita Ishani
 
 * **Roll Number:** EE24B023
 * **Fun / Interesting Fact:** Interested in business dynamics and industries
 * **Hobbies & Interests:** Skating and listening to music
 * **Author:** Vishvaa
+
+---
+### Nisha
+
+* **Roll Number:** EP25B022
+* **Fun / Interesting Fact:** Likes blue
+* **Hobbies & Interests:** listening to music
+* **Author:** Bhuvana Keerthi K
+
+---
+
