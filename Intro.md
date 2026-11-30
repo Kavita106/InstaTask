@@ -21,6 +21,7 @@ Welcome to our open-source practice repo! Instead of writing your own bio, pair 
 * **Hobbies & Interests:** Badminton and Travelling with family
 * **Author:** Gagan Sai
 ---
+
 ### SriVijay
 
 * **Roll Number:** EE24B146
@@ -44,6 +45,16 @@ Welcome to our open-source practice repo! Instead of writing your own bio, pair 
 * **Author:** Tausif
 
 ---
+
+### Kavita
+
+* **Roll Number:** CE24B106
+* **Fun / Interesting Fact:** Likes watching movies and series
+* **Hobbies & Interests:** Listening to music, singing
+* **Author:** Srivijay
+
+---
+
 ### Prathiv
 
 * **Roll Number:** CH24B085
@@ -75,6 +86,16 @@ awake for 45 hours and then sleep for 24 hrs continuously.
 Watching anime and Investing.
 * **Author:** Pavuluri Navadeep
 
+---
+
+### Ishan
+
+* **Roll Number:** EE25B057
+* **Fun / Interesting Fact:** Can identify constellations in a clear sky.
+* **Hobbies & Interests:** Swimming and Astronomy.
+* **Author:** Ananya
+
+---
 ### Tanvi
 
 * **Roll Number:** ME25B132
@@ -88,3 +109,32 @@ Watching anime and Investing.
 * **Fun / Interesting Fact:**  Knew about Claude very few days back, and say different hobbies everytime someone asks
 * **Hobbies & Interests:** Reading stories, doing art and crafts, etc have many hobbies
 * **Author:** Sanjay
+
+---
+
+### Abinav
+
+* **Roll Number:** ME25B006
+* **Fun / Interesting Fact:** Can sleep at any time and anywhere
+* **Hobbies & Interests:** Watching anime, going to gym and sleeping
+* **Author:** Jeet
+
+---
+### Jetha Harshini
+* **Roll Number:** EE24B124
+* **Fun / Interesting Fact:** Introvert on the outside, extrovert on the inside.
+* **Hobbies & Interests:**  Photography, Drawing, and creative stuff and I'm pretty much excited to improve my coding skills.
+* **Author:** Kartheek
+### Shubra
+
+* **Roll Number:** MM24B015
+* **Fun / Interesting Fact:** She is an ambivert who enjoys spending time with people but also values having her own space.
+*  **Hobbies & Interests:** sketching, listening to music
+* **Author:** Jetha Harshini
+
+### JEET INDER
+
+* **Roll Number:** ME24B026
+* **Fun / Interesting Fact:** loves coffee so much that he can't function well without having it in the morning.
+*  **Hobbies & Interests:** he likes reading novels and watching anime
+* **Author:** abinav
