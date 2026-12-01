@@ -139,6 +139,14 @@ Watching anime and Investing.
 *  **Hobbies & Interests:** he likes reading novels and watching anime
 * **Author:** abinav
 
+
+### Harshita Ishani
+
+* **Roll Number:** EE24B023
+* **Fun / Interesting Fact:** Interested in business dynamics and industries
+* **Hobbies & Interests:** Skating and listening to music
+* **Author:** Vishvaa
+
 ---
 ### Nisha
 
