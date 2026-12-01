@@ -148,3 +148,9 @@ Watching anime and Investing.
 * **Author:** Bhuvana Keerthi K
 
 ---
+### Vishvaa
+
+* **Roll Number:** ME25B141
+* **Fun / Interesting Fact:** bursted crackers inside thr hostel room this diwali
+* **Hobbies & Interests:** Gym, football
+* **Author:** Ishan
